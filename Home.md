@@ -27,6 +27,9 @@ Welcome to the Turnip28 Simulator development wiki. This documentation covers pr
 - [Release Process](Release-Process.md) - Creating and deploying releases
 - [Session Discipline](Session-Discipline.md) - Documentation and memory management
 
+### Testing Guides
+- [V17 Data Model Testing](V17-Data-Model-Testing.md) - Manual testing for v17 rules rework
+
 ### Reference
 - [Commit Conventions](Commit-Conventions.md) - Message format and types
 - [RPC Protocol](RPC-Protocol.md) - Network communication reference
